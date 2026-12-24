@@ -204,6 +204,45 @@ color-mix is used for the newer browsers */
 
 /*** END Landing page banner adjustment: accounts for global H1 font color change ***/
 
+/* BEGIN banner background colors and font colors */
+
+.banner-light {
+  background: var(--LTG-Secondary-1, #e1ecf7);
+  color: var(--LTG-Primary-P2, #215c96);
+}
+
+.banner-dark {
+  background: var(--LTG-Primary-P2, #215c96);
+  color: var(--Grayscale-White, #fff);
+}
+
+/* END banner background colors and font colors */
+
+/* BEGIN homepage customizations */
+
+.hero-header {
+  color: var(--LTG-Primary-P2-darker, #153554) !important;
+  font-size: 37px;
+  font-style: normal;
+  font-weight: 700;
+  margin: 0;
+}
+
+.hero-banner {
+  background: var(--LTG-Secondary-1, #e1ecf7);
+}
+
+.hero-image {
+  border-radius: 4px;
+  display: inline-block;
+}
+
+.homepage-news {
+  background-color: var(--Grayscale-Gray-100, #ededef);
+}
+
+/* END homepage customizations */
+
 /**** BEGIN sticky side-nav fix due to Divi 5 update ****/
 
 .et_pb_row .et_pb_column.sticky-6,
