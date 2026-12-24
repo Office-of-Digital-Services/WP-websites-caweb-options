@@ -410,3 +410,24 @@ div.top-story article:focus-within {
   -webkit-mask: var(--linkedin-icon) center / contain no-repeat;
   mask: var(--linkedin-icon) center / contain no-repeat;
 }
+
+/* UTILITY CLASSES */
+.color-p2 {
+  color: var(--color-p2, #215c96) !important;
+}
+
+.color-p2-darker {
+  color: var(--color-p2-darker, #153554) !important;
+}
+
+.bg-p2 {
+  background-color: var(--color-p2, #215c96) !important;
+}
+
+.bg-p2-darker {
+  background-color: var(--color-p2-darker, #153554) !important;
+}
+
+.bg-s2 {
+  background-color: var(--color-s2, #a1d4d9) !important;
+}
