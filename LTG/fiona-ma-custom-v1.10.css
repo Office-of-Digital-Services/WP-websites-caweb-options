@@ -453,3 +453,39 @@ div.top-story article:focus-within {
 .color-white h6 {
   color: var(--color-white, #ffffff) !important;
 }
+
+nav.breadcrumbs {
+  width: 100%;
+  margin: 0 auto;
+  padding: 15px 15px 0;
+}
+
+@media (min-width: 576px) {
+  nav.breadcrumbs {
+    max-width: 540px;
+  }
+}
+
+@media (min-width: 768px) {
+  nav.breadcrumbs {
+    max-width: 720px;
+  }
+}
+
+@media (min-width: 992px) {
+  nav.breadcrumbs {
+    max-width: 960px;
+  }
+}
+
+@media (min-width: 1200px) {
+  nav.breadcrumbs {
+    max-width: 1140px;
+  }
+}
+
+@media (min-width: 1400px) {
+  nav.breadcrumbs {
+    max-width: 1320px;
+  }
+}
