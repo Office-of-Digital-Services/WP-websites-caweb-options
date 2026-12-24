@@ -18,7 +18,7 @@ body {
   font-family: "Public Sans", sans-serif;
   font-size: calc(1.25rem + 0.1vw) !important;
   line-height: 1.5 !important;
-  color: var(--primary-1, #252247) !important;
+  color: var(--text-color, #252247) !important;
 }
 
 h1,
@@ -35,7 +35,7 @@ h6,
 .h6 {
   font-family: "Neue Haas Grotesk", sans-serif;
   font-weight: 700;
-  color: var(--primary-1, #252247) !important;
+  color: var(--text-color, #252247);
 }
 
 .h1,
@@ -99,11 +99,7 @@ h6 {
   /* color variations are hardcoded for older browsers
 color-mix is used for the newer browsers */
 
-  --primary-1: #252247;
-  --primary-2: #ec4d25;
-  --primary-3: #f0ead9;
-  --secondary-1: #93a9c9;
-  --secondary-2: #a1d4d9;
+  --text-color: #252247;
 
   /* Highlight */
   --color-p1: #7bb0da;
@@ -157,45 +153,7 @@ color-mix is used for the newer browsers */
   --link-color-hover: var(--color-p2-darker);
 }
 
-.color-primary {
-  color: var(--primary-1, #252247);
-}
-
-.color-highlight {
-  color: var(--primary-2, #ec4d25);
-}
-
-.bg-primary-1 {
-  background-color: var(--primary-1, #252247);
-}
-
-.bg-primary-2 {
-  background-color: var(--primary-2, #ec4d25);
-}
-
-.bg-primary-3 {
-  background-color: var(--primary-3, #f0ead9);
-}
-
-.bg-secondary-1 {
-  background-color: var(--secondary-1, #93a9c9);
-}
-
-.bg-secondary-2 {
-  background-color: var(--secondary-2, #a1d4d9);
-}
-
 /*** END Governor's Color Palette ***/
-
-/*** BEGIN Landing page banner adjustment: accounts for global H1 font color change ***/
-
-.landing-banner {
-  & .banner-content {
-    & h1 {
-      color: #215c96 !important;
-    }
-  }
-}
 
 .landing-gradient {
   background-image: none !important;
@@ -207,13 +165,13 @@ color-mix is used for the newer browsers */
 /* BEGIN banner background colors and font colors */
 
 .banner-light {
-  background: var(--LTG-Secondary-1, #e1ecf7);
-  color: var(--LTG-Primary-P2, #215c96);
+  background: var(--color-s1, #e1ecf7);
+  color: var(--color-p2, #215c96);
 }
 
 .banner-dark {
-  background: var(--LTG-Primary-P2, #215c96);
-  color: var(--Grayscale-White, #fff);
+  background: var(--color-p2, #215c96);
+  color: var(--white, #fff);
 }
 
 /* END banner background colors and font colors */
@@ -221,7 +179,7 @@ color-mix is used for the newer browsers */
 /* BEGIN homepage customizations */
 
 .hero-header {
-  color: var(--LTG-Primary-P2-darker, #153554) !important;
+  color: var(--color-p2-darker, #153554) !important;
   font-size: 37px;
   font-style: normal;
   font-weight: 700;
@@ -229,7 +187,7 @@ color-mix is used for the newer browsers */
 }
 
 .hero-banner {
-  background: var(--LTG-Secondary-1, #e1ecf7);
+  background: var(--color-s1, #e1ecf7);
 }
 
 .hero-image {
