@@ -416,6 +416,15 @@ div.top-story article:focus-within {
   color: var(--color-p2, #215c96) !important;
 }
 
+.color-p2 h1,
+.color-p2 h2,
+.color-p2 h3,
+.color-p2 h4,
+.color-p2 h5,
+.color-p2 h6 {
+  color: var(--color-p2, #215c96) !important;
+}
+
 .color-p2-darker {
   color: var(--color-p2-darker, #153554) !important;
 }
@@ -430,4 +439,17 @@ div.top-story article:focus-within {
 
 .bg-s2 {
   background-color: var(--color-s2, #a1d4d9) !important;
+}
+
+.color-white {
+  color: var(--color-white, #ffffff) !important;
+}
+
+.color-white h1,
+.color-white h2,
+.color-white h3,
+.color-white h4,
+.color-white h5,
+.color-white h6 {
+  color: var(--color-white, #ffffff) !important;
 }
