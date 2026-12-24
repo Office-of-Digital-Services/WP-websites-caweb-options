@@ -454,6 +454,7 @@ div.top-story article:focus-within {
   color: var(--color-white, #ffffff) !important;
 }
 
+/* BREADCRUMBS */
 nav.breadcrumbs {
   width: 100%;
   margin: 0 auto;
@@ -487,5 +488,41 @@ nav.breadcrumbs {
 @media (min-width: 1400px) {
   nav.breadcrumbs {
     max-width: 1320px;
+  }
+}
+
+/* MOBILE OVERLAY */
+@media (max-width: 992px) {
+  header.global-header .mobile-controlled {
+    background-color: var(--color-p2-dark, #20507f);
+  }
+}
+
+@media (max-width: 992px) {
+  header.global-header
+    .mobile-controlled
+    .navigation
+    .container
+    .nav-item
+    a.dropdown-item:active,
+  header.global-header
+    .mobile-controlled
+    .navigation
+    .container
+    .nav-item
+    a:active,
+  header.global-header
+    .mobile-controlled
+    .navigation
+    .container
+    .nav-item
+    a:focus,
+  header.global-header
+    .mobile-controlled
+    .navigation
+    .container
+    .nav-item
+    a:hover {
+    background-color: var(--color-p2, #215c96);
   }
 }
