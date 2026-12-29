@@ -509,6 +509,10 @@ nav.breadcrumbs {
   header.global-header .mobile-controlled {
     background-color: var(--color-p2-dark, #20507f);
   }
+
+  [aria-current="page"]:not(nav.breadcrumbs li, button.dt-paging-button) {
+    background-color: #005fcc !important;
+  }
 }
 
 @media (max-width: 992px) {
