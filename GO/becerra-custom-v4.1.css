@@ -1,0 +1,633 @@
+@charset "utf-8";
+/**** Becerra custom CSS: December 2026 ****/
+
+/*** BEGIN Utility header/branding ***/
+
+header.global-header .branding .header-organization-banner a img {
+  max-height: fit-content;
+}
+
+/*** END Utility header/branding ***/
+
+/*** BEGIN Governor's Typography ***/
+
+@import url("https://p.typekit.net/p.css?s=1&k=xns6bzl&ht=tk&f=43805.43806.43807.43808.43809.43810.43811.43812&a=37014747&app=typekit&e=css");
+
+@font-face {
+  font-family: "profile-pro";
+  src:
+    url("https://use.typekit.net/af/bcac55/00000000000000007735ca90/31/l?primer=7cdcb44be4a7db8877ffa5c0007b8dd865b3bbc383831fe2ea177f62257a9191&fvd=n3&v=3")
+      format("woff2"),
+    url("https://use.typekit.net/af/bcac55/00000000000000007735ca90/31/d?primer=7cdcb44be4a7db8877ffa5c0007b8dd865b3bbc383831fe2ea177f62257a9191&fvd=n3&v=3")
+      format("woff"),
+    url("https://use.typekit.net/af/bcac55/00000000000000007735ca90/31/a?primer=7cdcb44be4a7db8877ffa5c0007b8dd865b3bbc383831fe2ea177f62257a9191&fvd=n3&v=3")
+      format("opentype");
+  font-display: auto;
+  font-style: normal;
+  font-weight: 300;
+  font-stretch: normal;
+}
+
+@font-face {
+  font-family: "profile-pro";
+  src:
+    url("https://use.typekit.net/af/6b59f5/00000000000000007735ca93/31/l?primer=7cdcb44be4a7db8877ffa5c0007b8dd865b3bbc383831fe2ea177f62257a9191&fvd=i3&v=3")
+      format("woff2"),
+    url("https://use.typekit.net/af/6b59f5/00000000000000007735ca93/31/d?primer=7cdcb44be4a7db8877ffa5c0007b8dd865b3bbc383831fe2ea177f62257a9191&fvd=i3&v=3")
+      format("woff"),
+    url("https://use.typekit.net/af/6b59f5/00000000000000007735ca93/31/a?primer=7cdcb44be4a7db8877ffa5c0007b8dd865b3bbc383831fe2ea177f62257a9191&fvd=i3&v=3")
+      format("opentype");
+  font-display: auto;
+  font-style: italic;
+  font-weight: 300;
+  font-stretch: normal;
+}
+
+@font-face {
+  font-family: "profile-pro";
+  src:
+    url("https://use.typekit.net/af/b81d96/00000000000000007735ca96/31/l?primer=7cdcb44be4a7db8877ffa5c0007b8dd865b3bbc383831fe2ea177f62257a9191&fvd=n4&v=3")
+      format("woff2"),
+    url("https://use.typekit.net/af/b81d96/00000000000000007735ca96/31/d?primer=7cdcb44be4a7db8877ffa5c0007b8dd865b3bbc383831fe2ea177f62257a9191&fvd=n4&v=3")
+      format("woff"),
+    url("https://use.typekit.net/af/b81d96/00000000000000007735ca96/31/a?primer=7cdcb44be4a7db8877ffa5c0007b8dd865b3bbc383831fe2ea177f62257a9191&fvd=n4&v=3")
+      format("opentype");
+  font-display: auto;
+  font-style: normal;
+  font-weight: 400;
+  font-stretch: normal;
+}
+
+@font-face {
+  font-family: "profile-pro";
+  src:
+    url("https://use.typekit.net/af/df9b38/00000000000000007735ca98/31/l?primer=7cdcb44be4a7db8877ffa5c0007b8dd865b3bbc383831fe2ea177f62257a9191&fvd=i4&v=3")
+      format("woff2"),
+    url("https://use.typekit.net/af/df9b38/00000000000000007735ca98/31/d?primer=7cdcb44be4a7db8877ffa5c0007b8dd865b3bbc383831fe2ea177f62257a9191&fvd=i4&v=3")
+      format("woff"),
+    url("https://use.typekit.net/af/df9b38/00000000000000007735ca98/31/a?primer=7cdcb44be4a7db8877ffa5c0007b8dd865b3bbc383831fe2ea177f62257a9191&fvd=i4&v=3")
+      format("opentype");
+  font-display: auto;
+  font-style: italic;
+  font-weight: 400;
+  font-stretch: normal;
+}
+
+@font-face {
+  font-family: "profile-pro";
+  src:
+    url("https://use.typekit.net/af/8f71be/00000000000000007735ca9a/31/l?primer=7cdcb44be4a7db8877ffa5c0007b8dd865b3bbc383831fe2ea177f62257a9191&fvd=n5&v=3")
+      format("woff2"),
+    url("https://use.typekit.net/af/8f71be/00000000000000007735ca9a/31/d?primer=7cdcb44be4a7db8877ffa5c0007b8dd865b3bbc383831fe2ea177f62257a9191&fvd=n5&v=3")
+      format("woff"),
+    url("https://use.typekit.net/af/8f71be/00000000000000007735ca9a/31/a?primer=7cdcb44be4a7db8877ffa5c0007b8dd865b3bbc383831fe2ea177f62257a9191&fvd=n5&v=3")
+      format("opentype");
+  font-display: auto;
+  font-style: normal;
+  font-weight: 500;
+  font-stretch: normal;
+}
+
+@font-face {
+  font-family: "profile-pro";
+  src:
+    url("https://use.typekit.net/af/e3838f/00000000000000007735ca9c/31/l?primer=7cdcb44be4a7db8877ffa5c0007b8dd865b3bbc383831fe2ea177f62257a9191&fvd=i5&v=3")
+      format("woff2"),
+    url("https://use.typekit.net/af/e3838f/00000000000000007735ca9c/31/d?primer=7cdcb44be4a7db8877ffa5c0007b8dd865b3bbc383831fe2ea177f62257a9191&fvd=i5&v=3")
+      format("woff"),
+    url("https://use.typekit.net/af/e3838f/00000000000000007735ca9c/31/a?primer=7cdcb44be4a7db8877ffa5c0007b8dd865b3bbc383831fe2ea177f62257a9191&fvd=i5&v=3")
+      format("opentype");
+  font-display: auto;
+  font-style: italic;
+  font-weight: 500;
+  font-stretch: normal;
+}
+
+@font-face {
+  font-family: "profile-pro";
+  src:
+    url("https://use.typekit.net/af/3ff0c2/00000000000000007735ca9e/31/l?primer=7cdcb44be4a7db8877ffa5c0007b8dd865b3bbc383831fe2ea177f62257a9191&fvd=n7&v=3")
+      format("woff2"),
+    url("https://use.typekit.net/af/3ff0c2/00000000000000007735ca9e/31/d?primer=7cdcb44be4a7db8877ffa5c0007b8dd865b3bbc383831fe2ea177f62257a9191&fvd=n7&v=3")
+      format("woff"),
+    url("https://use.typekit.net/af/3ff0c2/00000000000000007735ca9e/31/a?primer=7cdcb44be4a7db8877ffa5c0007b8dd865b3bbc383831fe2ea177f62257a9191&fvd=n7&v=3")
+      format("opentype");
+  font-display: auto;
+  font-style: normal;
+  font-weight: 700;
+  font-stretch: normal;
+}
+
+@font-face {
+  font-family: "profile-pro";
+  src:
+    url("https://use.typekit.net/af/a56999/00000000000000007735caa0/31/l?primer=7cdcb44be4a7db8877ffa5c0007b8dd865b3bbc383831fe2ea177f62257a9191&fvd=i7&v=3")
+      format("woff2"),
+    url("https://use.typekit.net/af/a56999/00000000000000007735caa0/31/d?primer=7cdcb44be4a7db8877ffa5c0007b8dd865b3bbc383831fe2ea177f62257a9191&fvd=i7&v=3")
+      format("woff"),
+    url("https://use.typekit.net/af/a56999/00000000000000007735caa0/31/a?primer=7cdcb44be4a7db8877ffa5c0007b8dd865b3bbc383831fe2ea177f62257a9191&fvd=i7&v=3")
+      format("opentype");
+  font-display: auto;
+  font-style: italic;
+  font-weight: 700;
+  font-stretch: normal;
+}
+
+.tk-profile-pro {
+  font-family: "profile-pro", sans-serif;
+}
+
+body {
+  font-family: "effra-cc", sans-serif;
+  font-size: clamp(1.125rem, 1rem + 0.4vw, 1.25rem + 0.1vw) !important;
+  line-height: 1.5 !important;
+}
+
+h1,
+.h1,
+h2,
+.h2,
+h3,
+.h3,
+h4,
+.h4,
+h5,
+.h5,
+h6,
+.h6 {
+  font-family: "profile-pro", sans-serif;
+  font-weight: 900;
+  overflow-wrap: break-word;
+  hyphens: manual;
+}
+
+h1,
+.h1,
+h2,
+.h2,
+h3,
+.h3 {
+  text-wrap: balance;
+}
+
+.h1,
+h1 {
+  color: var(--color-p3-darker) !important;
+  font-size: clamp(2.5rem, 1.5rem + 5.2vw, 4.5rem);
+  margin-block: 3rem 1.6rem;
+  line-height: 1.2;
+}
+.h2,
+h2 {
+  font-size: clamp(2.125rem, 1.55rem + 3vw, 3.25rem);
+  margin-block: 2.7rem 1.4rem;
+  line-height: 1.3;
+}
+.h3,
+h3 {
+  font-size: clamp(1.875rem, 1.35rem + 2.3vw, 2.625rem);
+  margin-block: 2.4rem 1.2rem;
+  line-height: 1.35;
+}
+.h4,
+h4 {
+  font-size: clamp(1.6875rem, 1.25rem + 1.7vw, 2.125rem);
+  margin-block: 2rem 1rem;
+  line-height: 1.4;
+}
+.h5,
+h5 {
+  font-size: clamp(1.4375rem, 1.2rem + 1vw, 1.75rem);
+  margin-block: 1.7rem 0.8rem;
+  line-height: 1.5;
+}
+.h6,
+h6 {
+  font-size: clamp(1.3125rem, 1.15rem + 0.55vw, 1.5rem);
+  margin-block: 1.4rem 0.6rem;
+  line-height: 1.5;
+}
+.small {
+  font-size: clamp(1.0625rem, 1rem + 0.3vw, 1.125rem + 0.1vw) !important;
+}
+.lead {
+  font-size: clamp(1.1875rem, 1rem + 0.9vw, 1.4375rem + 0.1vw) !important;
+}
+
+/* Very small phones: keep long words like "administration" on one line */
+@media (max-width: 340px) {
+  .h1,
+  h1 {
+    font-size: 2.25rem;
+  }
+}
+
+/*** END Governor's Typography ***/
+
+/*** BEGIN Governor's Color palette ***/
+
+:root {
+  /* color variations are hardcoded for older browsers
+color-mix is used for the newer browsers */
+
+  /* Highlight */
+  --color-p1: #ff7253;
+  --color-p1-dark: #ec4d25;
+  --color-p1-darker: #c1401d;
+  --color-p1-darkest: #9f2f1d;
+  --color-p1-light: #ff9277;
+  --color-p1-lighter: #ffb79d;
+  --color-p1-lightest: #ffddd0;
+  /* Primary */
+  --color-p2: #366579;
+  --color-p2-dark: #2e5161;
+  --color-p2-darker: #253b46;
+  --color-p2-darkest: #1b2b31;
+  --color-p2-light: #60b6be;
+  --color-p2-lighter: #a1d4d9;
+  --color-p2-lightest: #c9e6e9;
+
+  /* Standout */
+  --color-p3: #3a3859;
+  --color-p3-dark: #2d2a4e;
+  --color-p3-darker: #252247;
+  --color-p3-darkest: #1a1a2e;
+  --color-p3-light: #4d4a69;
+  --color-p3-lighter: #77758c;
+  --color-p3-lightest: #b3b2bf;
+
+  /* Secondary 1 */
+  --color-s1: #e1f1f3;
+  --color-s1-darker: #d0e3e7;
+  --color-s1-lighter: #f0fafc;
+
+  /* Secondary 2 */
+  --color-s2: #c7d9ea;
+  --color-s2-dark: #adc7e0;
+  --color-s2-darker: #93b6d7;
+
+  /* Secondary 3 */
+  --color-s3: #f0ead9;
+  --color-s3-dark: #e0d3b2;
+  --color-s3-light: #f6f3e9;
+  --color-s3-lighter: #fcf9f3;
+
+  /* Main nav */
+  --mobile-menu-icon-color: var(--color-p2);
+  --main-nav-color: var(--color-p2);
+
+  /* Megamenu sub navigation background */
+  --sub-nav-bg: var(--color-s1-lighter);
+
+  /* Mobile navigation draver background */
+  --mobile-drawer: var(--color-p2-darker);
+  --mobile-drawer-active: var(--color-p2);
+
+  /* Global */
+  --link-color: var(--color-p2);
+  --link-color-hover: var(--color-p2-darker);
+}
+
+/** Border gradient **/
+.brd-btm-gradient-sm {
+  border-bottom: 0.5rem solid;
+  border-image: linear-gradient(90deg, #f5811b 45%, #ffa692 100%) 1;
+}
+
+.brd-btm-gradient-lg {
+  border-bottom: 1rem solid;
+  border-image: linear-gradient(90deg, #f5811b 45%, #ffa692 100%) 1;
+}
+
+/*** END Governor's Color Palette ***/
+
+/*** Breadcrumb font-color and :hover state adjustment ***/
+
+/* Font color */
+div:has(.landing-gradient) nav.breadcrumbs,
+div.et_pb_with_background nav.breadcrumbs {
+  > ul,
+  > ol {
+    > li {
+      color: var(--color-p3-darker) !important;
+      & a {
+        color: var(--color-p3-darker) !important;
+      }
+      &::after {
+        content: "";
+        color: var(--color-p3-darker) !important;
+        border-left-color: var(--color-p3-darker) !important;
+      }
+    }
+  }
+}
+
+/* Hover adjustment */
+div:has(.landing-gradient) nav.breadcrumbs,
+div.et_pb_with_background nav.breadcrumbs {
+  > ul,
+  > ol {
+    > li {
+      > a {
+        color: #fff;
+        -webkit-text-stroke: 0.75px transparent; /* reserve the stroke up front */
+        paint-order: stroke fill; /* draw stroke behind the text so letters stay crisp */
+
+        &:hover,
+        &:focus-visible {
+          color: #f5811b !important;
+          -webkit-text-stroke-color: #f5811b;
+        }
+      }
+    }
+  }
+}
+/*** BEGIN Landing page banner adjustment: accounts for global H1 font color change ***/
+
+.landing-banner {
+  & .banner-content {
+    & h1 {
+      color: var(--color-p3-darker) !important;
+      font-family: "profile-pro", sans-serif;
+      font-size: clamp(2.5rem, 1.5rem + 5.2vw, 4.5rem);
+      font-weight: 900;
+      margin-block: 3rem 1.6rem;
+      line-height: 1.25;
+    }
+  }
+}
+
+.landing-gradient {
+  background-image: none;
+  background-color: var(--color-s3);
+}
+
+/*** END Landing page banner adjustment: accounts for global H1 font color change ***/
+
+/**** BEGIN sticky side-nav fix due to Divi 5 update ****/
+
+.et_pb_row .et_pb_column.sticky-6,
+.et_flex_row .et_pb_column.sticky-6,
+.et_pb_column.sticky-6 {
+  position: sticky !important;
+  top: 220px !important;
+  align-self: flex-start !important;
+  height: fit-content !important;
+  min-height: 0 !important;
+}
+
+/**** END sticky side-nav fix due to Divi 5 update ****/
+
+/**** BEGIN Newsroom Top Story customized cards ****/
+
+/* ---------- Card styling ---------- */
+div.top-story article {
+  position: relative;
+  background-color: #f0fafc;
+  border: 1px solid #adc7e0;
+  border-radius: 5px;
+  padding: 1rem;
+}
+
+div.top-story article:hover {
+  box-shadow: rgba(0, 0, 0, 0.24) 0 3px 8px;
+  cursor: pointer;
+}
+
+/* ---------- Spacing ---------- */
+div.top-story article .entry-featured-image-url {
+  padding-block: 0 !important;
+}
+
+div.top-story article a.entry-featured-image-url {
+  max-width: 250px; /* replace with your original value */
+}
+
+div.top-story article h3 {
+  /*line-height: 1.2 !important;*/
+  margin-block: 0 !important;
+  padding-block-end: 0 !important;
+}
+
+div.top-story article h3 > a {
+  padding-block: 0 0.5rem !important;
+}
+
+div.top-story article .post-meta {
+  padding-block-start: 0.5rem !important;
+}
+
+div.top-story article .more-link {
+  padding-block: 0 !important;
+}
+
+/* ---------- Phone (default): image on top, text below ---------- */
+div.top-story article {
+  display: block;
+}
+
+div.top-story article .entry-featured-image-url {
+  display: block;
+  float: none !important;
+  width: 100% !important;
+  margin: 0 0 16px 0 !important;
+}
+
+div.top-story article .entry-featured-image-url img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+div.top-story article .entry-title,
+div.top-story article .post-meta,
+div.top-story article .post-content {
+  float: none !important;
+  width: 100% !important;
+  margin-left: 0 !important;
+}
+
+@media (max-width: 767px) {
+  div.top-story article a.entry-featured-image-url,
+  div.top-story article a.entry-featured-image-url img {
+    max-width: none;
+    width: 100%;
+    height: auto;
+  }
+}
+
+/* ---------- Tablet and desktop (768px+): image left, text right ---------- */
+@media (min-width: 768px) {
+  div.top-story article {
+    display: grid;
+    grid-template-columns: minmax(200px, 35%) 1fr;
+    column-gap: 24px;
+    align-items: start;
+  }
+
+  /* Clearfix pseudo-elements would become grid items */
+  div.top-story article.clearfix::before,
+  div.top-story article.clearfix::after {
+    display: none;
+  }
+
+  div.top-story article .entry-featured-image-url {
+    grid-column: 1;
+    grid-row: 1 / span 3;
+    margin-bottom: 0 !important;
+    width: 100% !important;
+  }
+
+  div.top-story article .entry-title,
+  div.top-story article .post-meta,
+  div.top-story article .post-content {
+    grid-column: 2;
+  }
+}
+
+/* ---------- Clickable article ---------- */
+div.top-story article .entry-title a::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+}
+
+div.top-story article .post-meta a,
+div.top-story article .more-link {
+  position: relative;
+  z-index: 2;
+}
+
+div.top-story article:hover .entry-title a {
+  text-decoration: underline;
+}
+
+div.top-story article:focus-within {
+  outline: 2px solid #005fcc;
+  outline-offset: 2px;
+}
+
+/**** END Newsroom Top Story customized cards ****/
+
+/* ICONS OVERRIDED */
+.ca-gov-icon-instagram::before {
+  content: "" !important;
+  display: inline-block;
+  width: 1em;
+  height: 1em;
+  vertical-align: -0.125em;
+  background-color: #2e5161;
+  -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M19.7,0c2.2,0,4.4,1.8,4.4,4v16c0,2.2-2.2,4-4.4,4H3.9c-2.2,0-3.9-1.8-3.9-4V4C0,1.8,1.8,0,3.9,0h15.7ZM8.1,3c-2.9,0-5.1,2.3-5.1,5.2v7.4c0,2.8,2.3,5.2,5.1,5.2h7.7c2.8,0,5.1-2.3,5.1-5.2v-7.4c0-2.9-2.3-5.2-5.2-5.2h-7.6ZM12.2,7.7c2.2,0,4,1.8,4,4.1,0,2.3-1.8,4.1-4,4.1-2.2,0-4-1.8-4-4.1,0-2.3,1.8-4.1,4-4.1ZM17.3,6c.6,0,1.1.5,1.1,1.1,0,.6-.4,1.1-1.1,1.1-.6,0-1.1-.5-1.1-1.1,0-.6.5-1.1,1.1-1.1Z'/%3E%3C/svg%3E")
+    center / contain no-repeat;
+  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M19.7,0c2.2,0,4.4,1.8,4.4,4v16c0,2.2-2.2,4-4.4,4H3.9c-2.2,0-3.9-1.8-3.9-4V4C0,1.8,1.8,0,3.9,0h15.7ZM8.1,3c-2.9,0-5.1,2.3-5.1,5.2v7.4c0,2.8,2.3,5.2,5.1,5.2h7.7c2.8,0,5.1-2.3,5.1-5.2v-7.4c0-2.9-2.3-5.2-5.2-5.2h-7.6ZM12.2,7.7c2.2,0,4,1.8,4,4.1,0,2.3-1.8,4.1-4,4.1-2.2,0-4-1.8-4-4.1,0-2.3,1.8-4.1,4-4.1ZM17.3,6c.6,0,1.1.5,1.1,1.1,0,.6-.4,1.1-1.1,1.1-.6,0-1.1-.5-1.1-1.1,0-.6.5-1.1,1.1-1.1Z'/%3E%3C/svg%3E")
+    center / contain no-repeat;
+}
+
+.ca-gov-icon-twitter::before {
+  --twitter-icon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M21.2,0c1.5,0,2.8,1.2,2.8,2.8v18.5c0,1.5-1.2,2.8-2.8,2.8H2.8C1.2,24,0,22.8,0,21.2V2.8C0,1.2,1.2,0,2.8,0h18.5ZM10,13.4l-6.7,7.6h1.5l5.9-6.6,4.8,6.6h5.2l-7.1-9.8,6.3-7h-1.5l-5.4,6.1-4.4-6.1H3.3l6.7,9.3ZM18.4,19.8h-2.4L5.6,5.3h2.4l10.5,14.5Z'/%3E%3C/svg%3E");
+
+  content: "" !important;
+  display: inline-block;
+  width: 1em;
+  height: 1em;
+  vertical-align: -0.125em;
+  background-color: #2e5161;
+  -webkit-mask: var(--twitter-icon) center / contain no-repeat;
+  mask: var(--twitter-icon) center / contain no-repeat;
+}
+
+.ca-gov-icon-facebook::before {
+  --facebook-icon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M21.2,0H2.8C1.2,0,0,1.2,0,2.8v18.5c0,1.5,1.2,2.8,2.8,2.8h8.8v-9.6h-3.2v-3.8h3.2v-2.8c0-3.3,2-5,4.8-5s2.5.1,2.9.1v3.4h-2c-1.6,0-1.9.8-1.9,1.9v2.4h3.7l-.5,3.8h-3.2v9.6h5.8c1.5,0,2.8-1.2,2.8-2.8V2.8c0-1.5-1.2-2.8-2.8-2.8Z'/%3E%3C/svg%3E");
+
+  content: "" !important;
+  display: inline-block;
+  width: 1em;
+  height: 1em;
+  vertical-align: -0.125em;
+  background-color: #2e5161;
+  -webkit-mask: var(--facebook-icon) center / contain no-repeat;
+  mask: var(--facebook-icon) center / contain no-repeat;
+}
+
+.ca-gov-icon-github::before {
+  --github-icon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M20,0H4C1.8,0,0,1.8,0,4v16c0,2.2,1.8,4,4,4h16c2.2,0,4-1.8,4-4V4c0-2.2-1.8-4-4-4ZM22,5.4c0,1.4-.2,2.7-.3,4.1v1.2c-.2.3-.2.5-.3.7-.7,1.9-2.5,2.7-4.4,2.6h-.7s0,0,0,0h-.2s0,0,0,0h.3c.4.1.8.2,1.1.4.8.3,1.7.8,2.2,1.6.5.9.3,1.8-.2,2.6-.2.3-.4.5-.6.7-.3.3-.5.5-.8.8-1.3,1.1-2.8,1.5-4.1,0-.5-.5-.9-1.3-1.2-2-.2-.4-.3-.8-.5-1.2v-.4c-.2,0-.2,0-.2,0,0,0,0,0,0,0l-.2.5c-.4,1.1-.9,2.4-1.8,3.2-1.1,1.1-2.3.9-3.5,0-.3-.2-.5-.4-.8-.7l-.5-.5c-.5-.5-.9-1.1-1-1.8-.1-.8.2-1.5.8-2.1.5-.5,1.2-.8,1.8-1,.3-.1.7-.2,1-.3h.3c0,0,0,0,0,0h-.3s0,0,0,0c-.5,0-.9,0-1.4,0-.8,0-1.6-.3-2.2-.7-.5-.4-1-.8-1.3-1.4-.1-.3-.2-.6-.3-.8v-.5c0,0-.2-1-.2-1-.1-1.4-.2-2.7-.3-4.1,0-.6,0-1.2.3-1.7.2-.3.5-.6.9-.7,1-.2,2.4.6,3.3,1.2.9.7,1.7,1.5,2.4,2.4.9,1.1,1.7,2.2,2.5,3.4.3.4.5.9.8,1.4.2-.5.5-1,.8-1.4.7-1.1,1.4-2.1,2.2-3.1.8-.9,1.7-1.9,2.6-2.7.4-.3.8-.5,1.2-.8.6-.3,1.5-.6,2.2-.5.4,0,.7.3.8.7.3.5.3,1.2.3,1.7Z'/%3E%3C/svg%3E");
+
+  content: "" !important;
+  display: inline-block;
+  width: 1em;
+  height: 1em;
+  vertical-align: -0.125em;
+  background-color: #2e5161;
+  -webkit-mask: var(--github-icon) center / contain no-repeat;
+  mask: var(--github-icon) center / contain no-repeat;
+}
+
+.ca-gov-icon-linkedin::before {
+  --tiktok-icon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M20,0c2.21,0,4,1.79,4,4v16c0,2.21-1.79,4-4,4H4C1.79,24,0,22.21,0,20V4C0,1.79,1.79,0,4,0h16ZM13.33,3.31v12.29c0,1.76-1.44,3.19-3.22,3.19-1.78,0-3.22-1.43-3.22-3.19,0-1.76,1.44-3.19,3.22-3.19.49,0,.96.11,1.38.31v-2.88c-.44-.1-.9-.16-1.38-.16-3.3,0-5.98,2.65-5.98,5.92,0,3.27,2.68,5.92,5.98,5.92,3.3,0,5.98-2.65,5.98-5.92v-6.6c1.26,1,2.86,1.6,4.6,1.6v-2.73c-2.54,0-4.6-2.04-4.6-4.55h-2.76Z'/%3E%3C/svg%3E");
+
+  content: "" !important;
+  display: inline-block;
+  width: 1em;
+  height: 1em;
+  vertical-align: -0.125em;
+  background-color: #133554;
+  -webkit-mask: var(--tiktok-icon) center / contain no-repeat;
+  mask: var(--tiktok-icon) center / contain no-repeat;
+}
+
+.ca-gov-icon-youtube::before {
+  --youtube-icon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M20 0C22.2091 0 24 1.79086 24 4V20C24 22.2091 22.2091 24 20 24H4C1.79086 24 0 22.2091 0 20V4C2.57702e-07 1.79086 1.79086 0 4 0H20ZM12 4.67871C12 4.67871 7.64791 4.67958 4.6416 4.91699C4.24571 4.91699 3.37512 4.91691 2.58496 5.78711C1.95253 6.41983 1.79419 7.84154 1.79395 7.84375C1.79395 7.84375 1.55664 9.6633 1.55664 11.3252V12.9062C1.55664 14.7148 1.79119 16.3684 1.79395 16.3877C1.79395 16.3877 2.03121 17.8901 2.58496 18.4443C3.37634 19.2357 4.40506 19.2363 4.87988 19.3154C6.54232 19.3946 12 19.5527 12 19.5527C12.0006 19.5527 16.3523 19.5528 19.3584 19.3154C19.7543 19.3154 20.6249 19.3145 21.415 18.4443C22.0479 17.8111 22.2061 16.3877 22.2061 16.3877C22.2088 16.3684 22.4434 14.7148 22.4434 12.9062V11.3252C22.4434 9.50595 22.2061 7.84375 22.2061 7.84375C22.206 7.8433 21.9688 6.34116 21.415 5.78711C20.624 4.99606 19.7534 4.99603 19.3584 4.91699C16.3523 4.67959 12.0006 4.67871 12 4.67871ZM17.0625 12.1162L8.91504 16.4678V7.84375L17.0625 12.1162Z'/%3E%3C/svg%3E");
+
+  content: "" !important;
+  display: inline-block;
+  width: 1em;
+  height: 1em;
+  vertical-align: -0.125em;
+  background-color: #2e5161;
+  -webkit-mask: var(--youtube-icon) center / contain no-repeat;
+  mask: var(--youtube-icon) center / contain no-repeat;
+}
+
+/* UTILITY CLASSES */
+.color-p2 {
+  color: var(--color-p2) !important;
+}
+
+.color-p2 h1,
+.color-p2 h2,
+.color-p2 h3,
+.color-p2 h4,
+.color-p2 h5,
+.color-p2 h6 {
+  color: var(--color-p2) !important;
+}
+
+.color-p2-darker {
+  color: var(--color-p2-darker) !important;
+}
+
+.bg-p2 {
+  background-color: var(--color-p2) !important;
+}
+
+.bg-p2-darker {
+  background-color: var(--color-p2-darker) !important;
+}
+
+.bg-s2 {
+  background-color: var(--color-s2) !important;
+}
+
+.color-white {
+  color: var(--color-white, #ffffff) !important;
+}
+
+.color-white h1,
+.color-white h2,
+.color-white h3,
+.color-white h4,
+.color-white h5,
+.color-white h6 {
+  color: var(--color-white, #ffffff) !important;
+}
