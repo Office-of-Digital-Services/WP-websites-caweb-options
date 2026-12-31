@@ -99,7 +99,7 @@ h6 {
   /* color variations are hardcoded for older browsers
 color-mix is used for the newer browsers */
 
-  --text-color: #252247;
+  --text-color: #3b3a48;
 
   /* Highlight */
   --color-p1: #7bb0da;
