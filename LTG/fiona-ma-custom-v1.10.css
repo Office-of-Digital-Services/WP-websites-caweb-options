@@ -543,3 +543,8 @@ nav.breadcrumbs {
     background-color: var(--color-p2, #215c96);
   }
 }
+
+.btn-primary:hover,
+.btn-primary:focus {
+  background-color: var(--color-p2-darker, #214a68) !important;
+}
